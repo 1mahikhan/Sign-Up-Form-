@@ -1,0 +1,92 @@
+html,
+body {
+    margin: 0;
+    padding: 0;
+}
+.background {
+    width: 40vw;
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.page {
+    display: flex;
+}
+.container {
+    flex: 1;
+    padding: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    
+}
+.name {
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+}
+.email-phone {
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+}
+.passwords {
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+}
+.form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+h1 {
+    font-size: 30px;
+}
+h2 {
+    font-size: 30px;
+}
+h3 {
+    font-size: 30px;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    background-color: #f5f5f5f5;
+}
+form input {
+    border-radius: 5px;
+}
+
+input:user-invalid {
+  border: 2px solid red;
+}
+input:user-valid {
+  border: 2px solid rgb(44, 151, 238);
+}
+input {
+    width: 220px;
+    height: 23px;
+    border: none;
+    border: 1px solid #ccc;
+}
+button {
+    background-color: #1A222B;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 300px;
+    margin-top: 40px;
+    
+}
+.bmw-logo {
+    position: absolute;
+    top: 530px;
+    left: 260px;
+    width: 45px;
+
+}
